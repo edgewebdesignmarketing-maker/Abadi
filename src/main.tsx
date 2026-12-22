@@ -6,5 +6,6 @@ import "@fontsource/atkinson-hyperlegible/700.css";
 import "./styles.css";
 
 const root = document.getElementById("root")!;
-if (root.firstElementChild) hydrateRoot(root, <App />);
-else createRoot(root).render(<App />);
+const app = <App path={location.pathname.replace(/(\.html|\/)$/, "") || "/"} />;
+if (root.firstElementChild) hydrateRoot(root, app);
+else createRoot(root).render(app);

@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
 const links = [
-  { href: "#leistungen", label: "Leistungen" },
-  { href: "#ueber-uns", label: "Über uns" },
-  { href: "#kontakt", label: "Kontakt" },
+  { href: "/#leistungen", label: "Leistungen" },
+  { href: "/#ueber-uns", label: "Über uns" },
+  { href: "/#kontakt", label: "Kontakt" },
 ];
 
 export function Header() {
@@ -45,7 +45,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <a className="btn btn--quiet" href="#kontakt">
+          <a className="btn btn--quiet" href="/#termin">
             Termin anfragen
           </a>
         </nav>

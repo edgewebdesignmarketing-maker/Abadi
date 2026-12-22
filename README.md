@@ -12,7 +12,10 @@ npm run build   # static site in dist/
 - `src/tokens.css`: colours, fonts, sizes and spacing
 - `src/components/`: header, hero, call button
 
+- `src/legal.tsx`: Impressum, Datenschutz, Cookies
+
 ## Before launch
 
-1. Replace the interim hero photo with the team photo and remove `hero__note` in `src/components/hero.tsx`.
-2. Remove `noindex` in `src/entry-server.tsx`.
+1. Fill every `[DOPLNIŤ: ...]` gap and have the practice check services and legal pages. The build stops if one is left once the site is live.
+2. Replace the interim hero photo with the team photo and remove `hero__note` in `src/components/hero.tsx`.
+3. In `src/site.ts` set `formEndpoint`, `url` and `live: true`. That removes `noindex` and adds the sitemap.

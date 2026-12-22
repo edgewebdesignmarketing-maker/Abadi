@@ -29,17 +29,13 @@ function GoogleLogo() {
 export function GoogleRating() {
   const value = site.rating.value.toLocaleString("de-AT");
   return (
-    <a
-      className="rating"
-      href={googleUrl}
-      target="_blank"
-      rel="noreferrer"
-      aria-label={`${value} von 5 Sternen bei ${site.rating.count} Google-Rezensionen, öffnet Google Maps`}
-    >
+    <a className="rating" href={googleUrl} target="_blank" rel="noreferrer">
       <GoogleLogo />
       <strong>{value}</strong>
+      <span className="visually-hidden">von 5 Sternen bei</span>
       <Stars value={site.rating.value} />
       <span>{site.rating.count} Rezensionen</span>
+      <span className="visually-hidden">auf Google</span>
     </a>
   );
 }

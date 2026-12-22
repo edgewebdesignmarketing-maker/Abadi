@@ -1,5 +1,5 @@
 /* Hallmark · shape: Sehprobe · genre: editorial · theme: custom · job: visit · idea: "The practice comes into focus the way letters do in an eye test" · vibe: "bright, calm, exact, trustworthy" · copy: verbatim
- * paper: #ffffff · accent: #00a8b5 · display: Plus Jakarta Sans · body: Atkinson Hyperlegible · hero: full-width photograph fading to white under a centred headline, from the client's sketch · nav: wordmark, links and white action, from the client's sketch · footer: not built yet · imagery: photographs · signature: the headline sharpens in three lens steps
+ * paper: #ffffff · accent: #00a8b5 · display: Plus Jakarta Sans · body: Atkinson Hyperlegible · hero: full-width photograph fading to white under a centred headline, from the client's sketch · nav: wordmark, links and white action, from the client's sketch · footer: address, phone and legal links on ink · imagery: photographs · signature: the headline sharpens in three lens steps
  * axes: light/grotesk/cool · posture: restrained · surface: absolute · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, the centred stack is the client's sketch; the lens steps and his own examination room make it his */
 /* Hallmark · waive 38iii · two whole lines in two colours, set once in the hero · the client asked for Augenarzt in blue and the name in dark */
@@ -259,6 +259,333 @@
   }
 }
 
+/* Shared by the sections below the hero */
+h2 {
+  max-width: 18ch;
+  font-size: var(--text-section);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  word-spacing: 0.06em;
+}
+h3 {
+  font-size: var(--text-title);
+  font-weight: 700;
+  line-height: 1.3;
+}
+main {
+  outline: none;
+}
+main p a,
+address a,
+.footer a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+main p a:hover,
+address a:hover,
+.footer a:hover {
+  text-decoration-thickness: 2px;
+}
+.missing {
+  background: none;
+  color: inherit;
+  text-decoration: underline dashed 1px;
+  text-underline-offset: 4px;
+}
+.btn--primary {
+  border-color: transparent;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  cursor: pointer;
+}
+.btn--primary:hover {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Services */
+.services {
+  padding-block: var(--space-5xl);
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+.services :focus-visible,
+.footer :focus-visible {
+  outline-color: var(--color-paper);
+}
+.services__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--space-4xl);
+}
+.services__head {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-3xl));
+  align-self: start;
+}
+.services__head p {
+  max-width: 36ch;
+  margin-top: var(--space-lg);
+  color: var(--color-on-dark-2);
+}
+.services dl {
+  margin: 0;
+}
+.services__item {
+  padding-block: var(--space-xl);
+  border-top: 1px solid var(--color-rule-dark);
+}
+.services__item:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.services__item:last-child {
+  padding-bottom: 0;
+}
+.services dt {
+  font: 700 var(--text-title)/1.3 var(--font-display);
+}
+.services dd {
+  max-width: 52ch;
+  margin: var(--space-xs) 0 0;
+  color: var(--color-on-dark-2);
+}
+
+/* About */
+.about {
+  padding-block: var(--space-5xl);
+}
+.about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: var(--space-4xl);
+  align-items: center;
+}
+.about__photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+}
+.about__text p {
+  max-width: 52ch;
+  margin-top: var(--space-lg);
+}
+.about__text h3 {
+  margin-top: var(--space-2xl);
+}
+.about__list {
+  margin-top: var(--space-md);
+}
+.about__list li {
+  padding-block: var(--space-md);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+/* Contact */
+.contact {
+  padding-block: var(--space-5xl);
+  background: var(--color-paper-2);
+}
+.contact__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--space-4xl);
+}
+.contact__form,
+.contact__info {
+  scroll-margin-top: var(--space-xl);
+}
+.form {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-lg);
+  max-width: 560px;
+  margin-top: var(--space-2xl);
+}
+.field {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.field > label,
+.field legend {
+  display: block;
+  padding: 0;
+  margin-bottom: var(--space-xs);
+  font-weight: 700;
+}
+.field > input {
+  width: 100%;
+  height: 56px;
+  padding-inline: var(--space-md);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-card);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font: inherit;
+}
+.field > input:hover {
+  border-color: var(--color-ink);
+}
+.field > input[aria-invalid] {
+  border-color: var(--color-error);
+}
+.field__error {
+  margin-top: var(--space-xs);
+  color: var(--color-error);
+}
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+.choices label {
+  position: relative;
+  cursor: pointer;
+}
+.choices input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.choices span {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding-inline: var(--space-lg);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-pill);
+  background: var(--color-paper);
+  transition: border-color var(--dur-short) var(--ease-out);
+}
+.choices label:hover span {
+  border-color: var(--color-ink);
+}
+.choices input:checked + span {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+.choices input:focus-visible + span {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.form__privacy {
+  max-width: 44ch;
+  color: var(--color-muted);
+}
+.form .btn {
+  min-height: 56px;
+  padding-inline: var(--space-xl);
+}
+.form__status:empty {
+  display: none;
+}
+.contact__info img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 35%;
+  border-radius: var(--radius-card);
+}
+address {
+  display: grid;
+  justify-items: start;
+  margin-top: var(--space-lg);
+  font-style: normal;
+}
+address strong {
+  font: 700 var(--text-title)/1.3 var(--font-display);
+}
+address a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+}
+.contact__info dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-xs) var(--space-lg);
+  margin: var(--space-md) 0 0;
+}
+.contact__info dt {
+  font-weight: 700;
+}
+.contact__info dd {
+  margin: 0;
+}
+
+/* Footer */
+.footer {
+  padding-block: var(--space-3xl);
+  background: var(--color-ink);
+  color: var(--color-on-dark-2);
+}
+.footer strong,
+.footer .footer__phone {
+  color: var(--color-paper);
+}
+.footer__grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-xl) var(--space-3xl);
+}
+.footer .footer__phone {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  font: 700 var(--text-title)/1 var(--font-display);
+  text-decoration: none;
+}
+.footer li,
+.footer li a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  min-height: 44px;
+}
+.footer ul {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  column-gap: var(--space-2xl);
+}
+
+/* Legal pages */
+.legal {
+  padding-block: var(--space-4xl) var(--space-5xl);
+}
+.legal h1 {
+  font-size: var(--text-section);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+.legal h2 {
+  max-width: none;
+  margin-top: var(--space-2xl);
+  font-size: var(--text-title);
+  letter-spacing: 0;
+}
+.legal p {
+  max-width: 62ch;
+  margin-top: var(--space-md);
+}
+
 .call-bar {
   display: none;
 }
@@ -322,7 +649,45 @@
   }
 }
 
+@media (max-width: 60rem) {
+  .services__grid,
+  .about__grid,
+  .contact__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2xl);
+  }
+  .services,
+  .about,
+  .contact {
+    padding-block: var(--space-4xl);
+  }
+  .services__head {
+    position: static;
+  }
+}
+
 @media (max-width: 40rem) {
+  .services,
+  .about,
+  .contact {
+    padding-block: var(--space-3xl);
+  }
+  .services__item {
+    padding-block: var(--space-lg);
+  }
+  .about__photo {
+    aspect-ratio: 1;
+    object-position: 50% 30%;
+  }
+  .choices span {
+    padding-inline: var(--space-md);
+  }
+  .form .btn {
+    width: 100%;
+  }
+  .footer {
+    padding-bottom: calc(var(--space-3xl) + var(--space-4xl));
+  }
   .hero {
     min-height: clamp(560px, calc(100svh - var(--header-height)), 720px);
   }

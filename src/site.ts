@@ -1,5 +1,10 @@
 /** Facts about the practice, copied from its Google Business Profile. */
 export const site = {
+  /** Launch switch: set the final domain and true. Removes noindex, adds canonical links and the sitemap. */
+  live: false,
+  url: "",
+  /** Address that receives the appointment form as JSON. Empty: the form says so and points to the phone. */
+  formEndpoint: "",
   name: "Dr. Med. Univ. Ahmad Abadi",
   street: "Wiedner Hauptstraße 135",
   postalCode: "1050",
@@ -10,10 +15,6 @@ export const site = {
   /** Read from Google on 22 December 2026. Update both together. */
   rating: { value: 4.2, count: 103 },
 };
-
-export const title = "Augenarzt in 1050 Wien | Dr. Ahmad Abadi";
-export const description =
-  "Augenarzt Dr. Ahmad Abadi, Wiedner Hauptstraße 135, 1050 Wien. Termin telefonisch unter 01 545 21 51 oder über das Formular anfragen.";
 
 const query = encodeURIComponent(`${site.name}, ${site.street}, ${site.postalCode} ${site.city}`);
 export const googleUrl = `https://www.google.com/maps/search/?api=1&query=${query}`;
