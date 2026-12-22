@@ -5,17 +5,17 @@ import { GoogleRating } from "./google-rating";
 export function Hero() {
   return (
     <section className="hero">
-      <picture className="hero__photo">
-        <source media="(max-width: 40rem)" srcSet="/images/ordination-phone.webp" width="635" height="760" />
+      <div className="hero__photo">
         <img
-          src="/images/ordination-1600.webp"
-          width="1600"
-          height="962"
-          alt="Untersuchungsraum mit Spaltlampe und Patientenstuhl in der Ordination Dr. Abadi"
+          src="/images/team-1400.webp"
+          srcSet="/images/team-700.webp 700w, /images/team-1400.webp 1400w"
+          sizes="100vw"
+          width="1400"
+          height="768"
+          alt="Dr. Ahmad Abadi mit vier Mitarbeiterinnen in der Ordination"
           fetchPriority="high"
         />
-      </picture>
-      <p className="hero__note">FOTO: Team, quer, ab 2000 px Breite</p>
+      </div>
       <div className="container hero__text">
         <GoogleRating />
         <h1>

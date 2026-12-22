@@ -1,4 +1,4 @@
-import type { ReactElement } from "react";
+import { type ReactElement, useEffect } from "react";
 import { About } from "./components/about";
 import { CallBar } from "./components/call-bar";
 import { Contact } from "./components/contact";
@@ -7,6 +7,7 @@ import { Header } from "./components/header";
 import { Hero } from "./components/hero";
 import { Services } from "./components/services";
 import { Cookies, Imprint, NotFound, Privacy } from "./legal";
+import { revealOnScroll } from "./reveal";
 
 type Page = { title: string; description: string; content: ReactElement };
 
@@ -50,6 +51,8 @@ export const notFound: Page = {
 };
 
 export default function App({ path }: { path: string }) {
+  useEffect(revealOnScroll, []);
+
   return (
     <>
       <a className="skip" href="#inhalt">

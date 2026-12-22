@@ -3,14 +3,18 @@ import { googleUrl, site } from "../site";
 const STAR = "M10 1.500l2.630 5.330 5.880.850-4.250 4.150 1 5.850L10 14.920l-5.260 2.760 1-5.850L1.490 7.680l5.880-.850z";
 
 function Stars({ value }: { value: number }) {
-  const row = [0, 1, 2, 3, 4].map((i) => <path key={i} d={STAR} transform={`translate(${i * 20})`} />);
+  const row = [0, 1, 2, 3, 4].map((i) => (
+    <g key={i} transform={`translate(${i * 20})`}>
+      <path d={STAR} style={{ animationDelay: `${700 + i * 90}ms` }} />
+    </g>
+  ));
   return (
     <svg className="stars" viewBox="0 0 100 20" width="100" height="20" aria-hidden="true">
       <clipPath id="stars-filled">
         <rect width={value * 20} height="20" />
       </clipPath>
       <g className="stars__empty">{row}</g>
-      <g clipPath="url(#stars-filled)">{row}</g>
+      <g className="stars__filled" clipPath="url(#stars-filled)">{row}</g>
     </svg>
   );
 }

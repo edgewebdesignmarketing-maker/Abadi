@@ -9,6 +9,8 @@
   --color-accent: #00a8b5;
   /* The accent, darkened until it reads as text on white (4.8:1). */
   --color-accent-text: #007f89;
+  /* The yellow of the Google logo beside the stars. */
+  --color-star: #fbbc05;
   --color-on-dark-2: #c3ced6;
   --color-rule-dark: #3b4c5c;
   --color-error: #a3261b;
@@ -47,6 +49,7 @@
   --dur-micro: 120ms;
   --dur-short: 220ms;
   --dur-long: 420ms;
+  --dur-reveal: 900ms;
 
   --z-raised: 10;
   --z-sticky: 200;

@@ -9,7 +9,7 @@ const contact = (
     <br />
     Telefon: <a href={site.phoneHref}>{site.phone}</a>
     <br />
-    E-Mail: <Missing>bestätigte E-Mail-Adresse</Missing>
+    E-Mail: <a href={`mailto:${site.email}`}>{site.email}</a>
   </p>
 );
 
@@ -22,7 +22,7 @@ export const Imprint = () => (
     <h2>Beruf und Kammer</h2>
     <p>
       Berufsbezeichnung: Facharzt für Augenheilkunde und Optometrie, verliehen in{" "}
-      <Missing>Staat, in dem die Berufsbezeichnung verliehen wurde, Titel bestätigen</Missing>
+      <Missing>Staat, in dem die Berufsbezeichnung verliehen wurde</Missing>
     </p>
     <p>Mitglied der Ärztekammer für Wien.</p>
     <p>
@@ -33,9 +33,7 @@ export const Imprint = () => (
       .
     </p>
     <h2>Umsatzsteuer</h2>
-    <p>
-      <Missing>UID-Nummer, falls vorhanden</Missing>
-    </p>
+    <p>UID-Nummer: {site.vatId}</p>
     <h2>Zweck der Website</h2>
     <p>Information über die Ordination und Anfrage von Terminen.</p>
   </>

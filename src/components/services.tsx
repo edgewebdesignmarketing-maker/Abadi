@@ -1,13 +1,12 @@
-import { Missing } from "./missing";
-
-/** Taken from public directories and the equipment in the practice photos. To be confirmed by the practice. */
+/** From the practice's own website, abadi.at, read on 22 December 2026. */
 const services = [
-  ["Sehtest und Brillenbestimmung", "Wir messen, wie gut Sie in der Ferne und in der Nähe sehen."],
-  ["Untersuchung an der Spaltlampe", "Der Arzt sieht Hornhaut und Linse stark vergrößert."],
+  ["Brillenbestimmung", "Wir messen, wie gut Sie in der Ferne und in der Nähe sehen."],
+  ["Kontaktlinsen", "Untersuchung, Anpassung und Kontrolle im eigenen Kontaktlinseninstitut."],
   ["Gesichtsfeldmessung", "Sie zeigt, ob Ihnen am Rand Ihres Blickfelds etwas entgeht."],
-  ["Laserbehandlung", "Ob ein Laser für Sie infrage kommt, bespricht der Arzt vorher mit Ihnen."],
-  ["Schielbehandlung und Sehschulung", "Für Augen, die nicht gut zusammenarbeiten."],
-  ["Nachkontrolle", "Wir schauen, wie Ihr Auge nach einer Behandlung heilt."],
+  ["Vorsorge bei Diabetes", "Wir kontrollieren, ob der Diabetes Ihre Netzhaut verändert."],
+  ["Laserbehandlung", "Dr. Abadi ist auf Laserbehandlungen der Makula und der Netzhaut spezialisiert."],
+  ["Kinderaugen und Schielen", "Eltern-Kind-Pass-Untersuchung, Früherkennung von Sehschwäche und Behandlung von Schielen."],
+  ["Führerschein-Begutachtung", "Wir prüfen Ihre Augen und auch, wie gut Sie in der Dämmerung sehen."],
 ];
 
 export function Services() {
@@ -15,15 +14,12 @@ export function Services() {
     <section className="services" id="leistungen">
       <div className="container services__grid">
         <div className="services__head">
-          <h2>Was wir untersuchen und behandeln</h2>
-          <p>Sie wissen nicht, was Sie brauchen? Rufen Sie an und beschreiben Sie, was Ihnen auffällt.</p>
-          <p>
-            <Missing>Leistungen von der Ordination bestätigen lassen</Missing>
-          </p>
+          <h2 data-reveal="">Was wir untersuchen und behandeln</h2>
+          <p data-reveal="">Sie wissen nicht, was Sie brauchen? Rufen Sie an und beschreiben Sie, was Ihnen auffällt.</p>
         </div>
         <dl>
           {services.map(([name, text]) => (
-            <div key={name} className="services__item">
+            <div key={name} className="services__item" data-reveal="">
               <dt>{name}</dt>
               <dd>{text}</dd>
             </div>
