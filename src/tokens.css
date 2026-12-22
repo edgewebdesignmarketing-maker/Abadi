@@ -1,0 +1,63 @@
+:root {
+  --color-paper: #ffffff;
+  --color-paper-2: #f3f7f8;
+  --color-paper-3: #e6eef0;
+  --color-ink: #1a2b3c;
+  --color-ink-2: #41505f;
+  --color-muted: #55636f;
+  --color-rule: #d8e1e5;
+  --color-accent: #00a8b5;
+  /* The accent, darkened until it reads as text on white (4.8:1). */
+  --color-accent-text: #007f89;
+  --color-accent-ink: var(--color-ink);
+  --color-focus: var(--color-ink);
+
+  --font-display: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+
+  --text-sm: 1rem;
+  --text-md: 1.125rem;
+  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.25rem);
+  --text-display: clamp(2.125rem, 5vw + 1.125rem, 4.5rem);
+  --tracking-display: -0.03em;
+
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+  --space-5xl: 128px;
+
+  --container: 1240px;
+  --gutter: 32px;
+  --header-height: 80px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-toast: 500;
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --gutter: 24px;
+    --header-height: 64px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 16px;
+  }
+}
