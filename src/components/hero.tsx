@@ -5,17 +5,6 @@ import { GoogleRating } from "./google-rating";
 export function Hero() {
   return (
     <section className="hero">
-      <div className="hero__photo">
-        <img
-          src="/images/team-1400.webp"
-          srcSet="/images/team-700.webp 700w, /images/team-1400.webp 1400w"
-          sizes="100vw"
-          width="1400"
-          height="768"
-          alt="Dr. Ahmad Abadi mit vier Mitarbeiterinnen in der Ordination"
-          fetchPriority="high"
-        />
-      </div>
       <div className="container hero__text">
         <GoogleRating />
         <h1>
@@ -26,6 +15,28 @@ export function Hero() {
           Rufen Sie an und vereinbaren Sie Ihren Termin.
         </p>
         <CallButton id="anrufen" label={site.phone} />
+      </div>
+      <div className="container">
+        <div className="stage">
+          <p className="stage__fact">
+            <strong>{site.insurance}</strong>
+            Bringen Sie bitte Ihre <span>e-card</span> mit.
+          </p>
+          <img
+            className="stage__team"
+            src="/images/team-1370.webp"
+            srcSet="/images/team-760.webp 760w, /images/team-1370.webp 1370w"
+            sizes="(max-width: 60rem) 100vw, 760px"
+            width="1370"
+            height="730"
+            alt="Dr. Ahmad Abadi mit vier Mitarbeiterinnen seiner Ordination"
+            fetchPriority="high"
+          />
+          <p className="stage__fact">
+            <strong>Vier Sprachen</strong>
+            Deutsch, Englisch, Arabisch und Persisch.
+          </p>
+        </div>
       </div>
     </section>
   );

@@ -1,7 +1,18 @@
+import { useEffect, useState } from "react";
 import { googleUrl, site } from "../site";
 import { AppointmentForm } from "./appointment-form";
 
+/** The weekday in Vienna, named as in `site.hours`. Set in the browser, because the page is built on another day. */
+function useToday() {
+  const [today, setToday] = useState<string>();
+  useEffect(() => {
+    setToday(new Date().toLocaleDateString("de-AT", { weekday: "long", timeZone: "Europe/Vienna" }));
+  }, []);
+  return today;
+}
+
 export function Contact() {
+  const today = useToday();
   return (
     <section className="contact">
       <div className="container contact__grid">
@@ -32,8 +43,8 @@ export function Contact() {
           <h3>Ordinationszeiten</h3>
           <dl>
             {site.hours.map(([day, time]) => (
-              <div key={day}>
-                <dt>{day}</dt>
+              <div key={day} data-today={day === today || undefined}>
+                <dt>{day === today ? `${day}, heute` : day}</dt>
                 <dd>{time}</dd>
               </div>
             ))}

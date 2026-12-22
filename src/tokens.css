@@ -26,6 +26,7 @@
   --text-display: clamp(2.125rem, 5vw + 1.125rem, 4.5rem);
   --text-section: clamp(2rem, 2.4vw + 1.125rem, 3.25rem);
   --text-title: clamp(1.25rem, 0.8vw + 1rem, 1.625rem);
+  --text-service: clamp(1.375rem, 1.6vw + 0.875rem, 2.25rem);
   --tracking-display: -0.03em;
 
   --space-2xs: 4px;
